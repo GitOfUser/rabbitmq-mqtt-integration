@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: rabbitmq-mqtt-integration
+
+mqtt:
+  broker:
+    url: tcp://localhost:1883
+    username: guest
+    password: guest
+    client-id: spring-mqtt-client
+  topic:
+    publish: demo/publish
+    subscribe: demo/subscribe
+    qos: 1
